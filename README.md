@@ -15,7 +15,9 @@
 
 🥉 **3rd of 15+ projects in its division, Amity Innovation Day** · RAIoT Labs, Amity University Rajasthan
 
-<!-- PHOTO / DEMO: add a robot photo or GIF here, e.g. <img src="docs/media/riva.jpg" width="600"/> -->
+<img src="docs/media/riva.jpg" width="620" alt="RIVA concept render"/>
+
+<sub>Concept render of RIVA's design. Hardware photos and a demo video are coming.</sub>
 
 </div>
 
