@@ -206,5 +206,7 @@ In the app's Settings, enter the robot's IP address (shown in the serial log, or
 
 ## 🙏 Credits
 
-- **Built by [Pranav Sahu](https://github.com/pranavsahu99s)** (companion app, AI pipeline and firmware), co-built with a teammate at **RAIoT Labs, Amity University Rajasthan**.
+- **[Pranav Sahu](https://github.com/pranavsahu99s)**: companion app, AI pipeline and firmware.
+- **[Ayush Kumar](https://github.com/ayush-kr-18)**: co-builder.
+- Built at **RAIoT Labs, Amity University Rajasthan**.
 - RIVA builds on the open-source **[Sesame robot](https://github.com/dorianborian/sesame-robot)** by dorianborian (Apache-2.0), which was the starting reference; the OLED face bitmaps come from that project. RIVA's FreeRTOS firmware architecture, interrupt-driven reflexes, voice pipeline, AI persona and companion app were written for this project.
