@@ -1,0 +1,12 @@
+# Secrets
+firmware/riva_firmware/secrets.h
+.env
+
+# Build output
+firmware/**/build/
+
+# Node / Expo
+node_modules/
+.expo/
+dist/
+web-build/
